@@ -1,0 +1,25 @@
+# **Model Named**
+
+# Core PyTorch (CPU/GPU compatible - will auto-detect CUDA if available)
+# torch==2.1.2+cu118 --extra-index-url https://download.pytorch.org/whl/cu118
+
+# Numerical Computing
+numpy>=1.21.0,<2.0.0
+scipy==1.9.3
+# Machine Learning
+scikit-learn>=1.0.0,<2.0.0
+setuptools
+
+# Progress Bars
+tqdm>=4.60.0
+
+# Jupyter Support (for .ipynb files)
+jupyter>=1.0.0
+notebook>=6.4.0
+ipykernel>=6.0.0
+matplotlib>=3.5.0  # For plotting and visualization
+
+# Development tools (optional)
+# pytest>=6.0.0
+# black>=22.0.0
+# flake8>=4.0.0

@@ -1,0 +1,10 @@
+[project]
+name = "l-cognn"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "ipykernel>=6.30.1",
+    "jupyter>=1.1.1",
+]
